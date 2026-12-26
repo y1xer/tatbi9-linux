@@ -1,0 +1,36 @@
+n=3
+while [ $n -gt 0 ]
+do
+  echo "kalimat sirr?"
+  read -s pass
+ h=$(echo -n "$pass" | sha256sum)
+  if [ "$h" = "$(cat pass.hash)" ]
+  then break
+  fi
+  n=$((n-1))
+  echo "ghalat! bqaw $n"
+done
+if [ $n -eq 0 ]
+then echo "tblokit!"; exit
+fi
+cowsay marhba yasser
+while true
+do
+  echo "===== MENU ====="
+  echo "1) lo3ba"
+  echo "2) calculatrice"
+  echo "3) notes"
+  echo "4) backup"
+  echo "q) khroj"
+  read x
+  case $x in
+    "1") bash game.sh ;;
+    "2") bash calc2.sh ;;
+    "3") bash notes.sh ;;
+    "4") bash backup.sh ;;
+"q") break ;;
+    *) echo "ikhtiyar ghalet" ;;
+  esac
+done
+echo "bslama!"
+
