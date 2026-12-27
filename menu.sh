@@ -1,9 +1,18 @@
+affichi() {
+  echo "===== MENU ====="
+  echo "1) lo3ba"
+  echo "2) calculatrice"
+  echo "3) notes"
+  echo "4) backup"
+  echo "q) khroj"
+}
+
 n=3
 while [ $n -gt 0 ]
 do
   echo "kalimat sirr?"
   read -s pass
- h=$(echo -n "$pass" | sha256sum)
+  h=$(echo -n "$pass" | sha256sum)
   if [ "$h" = "$(cat pass.hash)" ]
   then break
   fi
@@ -16,21 +25,15 @@ fi
 cowsay marhba yasser
 while true
 do
-  echo "===== MENU ====="
-  echo "1) lo3ba"
-  echo "2) calculatrice"
-  echo "3) notes"
-  echo "4) backup"
-  echo "q) khroj"
+  affichi
   read x
   case $x in
     "1") bash game.sh ;;
     "2") bash calc2.sh ;;
     "3") bash notes.sh ;;
     "4") bash backup.sh ;;
-"q") break ;;
+    "q") break ;;
     *) echo "ikhtiyar ghalet" ;;
   esac
 done
 echo "bslama!"
-
