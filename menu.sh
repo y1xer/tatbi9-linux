@@ -7,6 +7,7 @@ affichi() {
   echo "5) waqt"
   echo "6) todo"
   echo "7) quiz"
+  echo "8) jadwal"
   echo "q) khroj"
 }
 
@@ -38,6 +39,7 @@ do
     "5") date ;;
     "6") bash todo.sh ;;
     "7") bash quiz.sh ;;
+    "8") bash jadwal.sh ;;
     "q") break ;;
     *) echo "ikhtiyar ghalet" ;;
   esac
