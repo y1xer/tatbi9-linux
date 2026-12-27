@@ -5,6 +5,7 @@ affichi() {
   echo "3) notes"
   echo "4) backup"
   echo "5) waqt"
+  echo "6) todo"
   echo "q) khroj"
 }
 
@@ -34,6 +35,7 @@ do
     "3") bash notes.sh ;;
     "4") bash backup.sh ;;
     "5") date ;;
+    "6") bash todo.sh ;;
     "q") break ;;
     *) echo "ikhtiyar ghalet" ;;
   esac
