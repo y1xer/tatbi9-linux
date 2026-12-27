@@ -9,7 +9,17 @@ Mon premier projet Linux, fait avec Bash dans Termux.
 - backup.sh : sauvegarde
 
 ## Lancer
+```
 pkg install cowsay
 read -s p; echo -n "$p" | sha256sum > pass.hash
 bash menu.sh
-x
+```
+
+## Menu
+1) lo3ba: khammen raqm
+2) calculatrice
+3) notes
+4) backup
+5) waqt
+6) todo: zid, chouf, msa7
+- q) khroj
