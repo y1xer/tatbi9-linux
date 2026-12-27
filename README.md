@@ -24,4 +24,5 @@ bash menu.sh
 4) backup
 5) waqt
 6) todo: zid, chouf, msa7
+7) quiz: as2ila 3la Bash
 - q) khroj
