@@ -26,4 +26,5 @@ bash menu.sh
 6) todo: zid, chouf, msa7
 7) quiz: as2ila 3la Bash
 8) jadwal: jadwal dharb
+9) timer: mou2aqit
 - q) khroj
