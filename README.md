@@ -1,5 +1,7 @@
 # tatbi9 linux
 
+Masrou3 bach nt3alem Bash: menu fih lo3ba, calculatrice, notes, backup, waqt w todo.
+
 Mon premier projet Linux, fait avec Bash dans Termux.
 
 - menu.sh : menu principal avec mot de passe
