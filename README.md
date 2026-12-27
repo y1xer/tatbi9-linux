@@ -1,1 +1,15 @@
 # tatbi9 linux
+
+Mon premier projet Linux, fait avec Bash dans Termux.
+
+- menu.sh : menu principal avec mot de passe
+- game.sh : deviner un nombre (1-100)
+- calc2.sh : calculatrice
+- notes.sh : carnet de notes
+- backup.sh : sauvegarde
+
+## Lancer
+pkg install cowsay
+read -s p; echo -n "$p" | sha256sum > pass.hash
+bash menu.sh
+x
