@@ -1,5 +1,5 @@
 affichi() {
-  echo "===== MENU ====="
+  echo -e "\e[32m===== MENU =====\e[0m"
   echo "1) lo3ba"
   echo "2) calculatrice"
   echo "3) notes"
