@@ -22,7 +22,7 @@ do
   then break
   fi
   n=$((n-1))
-  echo "ghalat! bqaw $n"
+  echo -e "\e[31mghalat! bqaw $n\e[0m"
 done
 if [ $n -eq 0 ]
 then echo "tblokit!"; exit
