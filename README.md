@@ -27,4 +27,5 @@ bash menu.sh
 7) quiz: as2ila 3la Bash
 8) jadwal: jadwal dharb
 9) timer: mou2aqit
+10) kalma: khammen lkalma
 - q) khroj
