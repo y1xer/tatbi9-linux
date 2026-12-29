@@ -9,6 +9,7 @@ affichi() {
   echo "7) quiz"
   echo "8) jadwal"
   echo "9) timer"
+  echo "10) kalma"
   echo "q) khroj"
 }
 
@@ -42,6 +43,7 @@ do
     "7") bash quiz.sh ;;
     "8") bash jadwal.sh ;;
     "9") bash timer.sh ;;
+    "10") bash kalma.sh ;;
     "q") break ;;
     *) echo "ikhtiyar ghalet" ;;
   esac
